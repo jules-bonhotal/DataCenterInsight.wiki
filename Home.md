@@ -14,4 +14,5 @@
 - Agréger (heures, "energia" : moyenne si instantané / cumulé si cumulatif)
 - Trouver un moyen d'agréger les autres (KWh, W)
 - Graph unités d'energie (maquette)
+- Ecrire README.md de présentation du projets (fonctionnement, utilisation, ...)
 - Réfléchier au calcul du prix et rajouter la colonne
