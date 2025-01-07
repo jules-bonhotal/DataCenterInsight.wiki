@@ -1,6 +1,6 @@
-# Wiki : Data-Server Viz
+# Planning
 
-### Séance du 18/12/2024 (Rédaction : AUMASSON Yanis)
+## Séance du 18/12/2024 (Rédaction : AUMASSON Yanis)
 
 - Préprocessing des données :  AUMASSON Yanis et HANAMPATRA Gernido
 	- Correction des valeurs nulles du semestres du semestre 2 (S2)
@@ -10,7 +10,7 @@
 - Maquettage : KOCHKAR Baya et BONHOTAL Jules
 	- Création d'une maquette sur la visualisation "calendrier" puis sélection d'un intervalle spécifique
 
-Todo :
+### Todo
 
 - Agréger (heures, "energia" : moyenne si instantané / cumulé si cumulatif)
 - Trouver un moyen d'agréger les autres (KWh, W)
@@ -18,7 +18,7 @@ Todo :
 - Ecrire README.md de présentation du projets (fonctionnement, utilisation, ...)
 - Réfléchier au calcul du prix et rajouter la colonne
 
-### Séance du 07/01/2025 (Rédaction : HANAMPATRA Gernido)
+## Séance du 07/01/2025 (Rédaction : HANAMPATRA Gernido)
 
 - Prétraitement des données : HANAMPATRA Gernido
 	- Correction du calcul pour l'agrégation des kWh pour chaque échelle.
@@ -38,7 +38,7 @@ Todo :
 	- Interface sous forme de timeline pour une sélection plus précise
 	- Interface sous forme d'horloge pour une sélection par tranche d'heures/minutes etc.
 
-Todo :
+### Todo
 
 - Filtrer les données par semaine (numéro entre 1 et 52)
 - Finaliser les interfaces de sélection de timeframes (corriger bugs)
