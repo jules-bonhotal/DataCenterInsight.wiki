@@ -1,6 +1,6 @@
 # Wiki : Data-Server Viz
 
-### Séance du 18/12/2024
+### Séance du 18/12/2024 (Rédaction : AUMASSON Yanis)
 
 - Préprocessing des données :  AUMASSON Yanis et HANAMPATRA Gernido
 	- Correction des valeurs nulles du semestres du semestre 2 (S2)
@@ -10,9 +10,41 @@
 - Maquettage : KOCHKAR Baya et BONHOTAL Jules
 	- Création d'une maquette sur la visualisation "calendrier" puis sélection d'un intervalle spécifique
 
-#### Todo : 
+Todo :
+
 - Agréger (heures, "energia" : moyenne si instantané / cumulé si cumulatif)
 - Trouver un moyen d'agréger les autres (KWh, W)
 - Graph unités d'energie (maquette)
 - Ecrire README.md de présentation du projets (fonctionnement, utilisation, ...)
 - Réfléchier au calcul du prix et rajouter la colonne
+
+### Séance du 07/01/2025 (Rédaction : HANAMPATRA Gernido)
+
+- Prétraitement des données : HANAMPATRA Gernido
+	- Correction du calcul pour l'agrégation des kWh pour chaque échelle.
+	- Ajout du prix associé à la consommation en USD/kWh pour chaque échelle.
+
+- Déploiement du site sur GitHub Pages : AUMASSON Yanis
+
+- Line charts : AUMASSON Yanis
+	- Pour les mesures suivantes : Voltage, Current, Power, Frequency, Active Energy, Temperature, Power Factor
+
+- Ecriture d'une fonction pour filtrer les données en fonction d'une plage de dates (pour les minutes, heures, jours) : KOCHKAR Baya
+
+- Interface et logique JS du sélecteur de mesures (Voltage, Current, Power, Frequency, Active Energy, Temperature, Power Factor, Consommation %) : BONHOTAL Jules
+
+- Interface pour la sélection d'une timeframe : BONHOTAL Jules
+	- Interface sous forme de Calendar Map
+	- Interface sous forme de timeline pour une sélection plus précise
+	- Interface sous forme d'horloge pour une sélection par tranche d'heures/minutes etc.
+
+Todo :
+
+- Filtrer les données par semaine (numéro entre 1 et 52)
+- Finaliser les interfaces de sélection de timeframes (corriger bugs)
+- Finaliser les line charts (tester sur les nouvelles données, rajouter un tooltip pour avoir les valeurs exactes, améliorations diverses)
+- Faire les visualisations suivantes : 
+	- Pie chart, Graphique de couche et Graphique de rank pour le % des consos (CPU, RAM, GPU)
+	- Graphe de corrélation
+	- Visualiser la consommation en kWh par une couleur sur la Calendar Map.
+- Merger les visualisations de chacun pour avoir un site fonctionnel
