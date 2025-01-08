@@ -89,4 +89,4 @@ Pour la consommation électrique (Active Energy), on multiplie la valeur par l'u
 
 Désormais, la mesure "fecha_servidor" vaut soit un timestamp pour les minutes, heures et jours. Soit un numéro de semaine pour les semaines.
 
-Nous avons rajouté une mesure "cost" qui donne le coût estimé en USD/kWh à chaque échelle de temps (minute, heure, jour, semaine).
+Nous avons rajouté une mesure "cost" qui donne le coût estimé en USD à chaque échelle de temps (minute, heure, jour, semaine) à partir de ces [valeurs](https://worldpopulationreview.com/country-rankings/cost-of-electricity-by-country).
