@@ -4,6 +4,8 @@
 
 ## Séance du 18/12/2024 (Rédaction : AUMASSON Yanis)
 
+### Done
+
 - Préprocessing des données :  AUMASSON Yanis et HANAMPATRA Gernido
 	- Correction des valeurs nulles du semestres du semestre 2 (S2)
 	- Agrégation du S1 et S2 par minutes, heures, jours, semaines. (cf : preprocessing_S1.ipynb et preprocessing_S2.ipynb)
@@ -21,6 +23,8 @@
 - Réfléchier au calcul du prix et rajouter la colonne
 
 ## Séance du 07/01/2025 (Rédaction : HANAMPATRA Gernido)
+
+### Done
 
 - Prétraitement des données : HANAMPATRA Gernido
 	- Correction du calcul pour l'agrégation des kWh pour chaque échelle.
