@@ -78,6 +78,8 @@ On a décidé d'enlever les métriques Power (W) et Power Factor (FP).
 - Adapter les axes des graphes au timeframe sélectionné
 - Rajouter les unités sur les graphes
 - Visualiser la consommation en kWh par une couleur sur la Calendar Map.
+- Modifier le css
+- Adapter le graphique en couche en fonction du timeframe.
 
 # Documentation
 
