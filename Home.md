@@ -1,6 +1,6 @@
 # Wiki : Data‐Server Viz
 
-# Planning
+# Planning (Avancement)
 
 ## Séance du 18/12/2024 (Rédaction : AUMASSON Yanis)
 
@@ -64,7 +64,20 @@
 - Graphique en couche et pie chart qui s'adapte au timeframe : KOCHKAR Baya
 - Correction de bugs : HANAMPATRA Gernido 
 
+<img width="1453" alt="Sélection de métriques" src="https://github.com/user-attachments/assets/3929528a-33de-483a-b9b9-967a18f35739" />
+<img width="1453" alt="Sélection du timeframe" src="https://github.com/user-attachments/assets/da6b17e7-4dcc-46d1-b403-dbcef9723940" />
+<img width="982" alt="Linecharts des différentes mesures" src="https://github.com/user-attachments/assets/7f89b599-6232-48ce-a8a4-84142fcbed19" />
+<img width="405" alt="Pourcentage de consommation kWh CPU, RAM, GPU" src="https://github.com/user-attachments/assets/474288f6-f9fa-40ff-baed-c5cec6b6de53" />
+<img width="569" alt="Pie chart de conommation CPU, RAM, GPU" src="https://github.com/user-attachments/assets/02079029-ca34-451e-a844-75f9e2aad569" />
+
+On a décidé d'enlever les métriques Power (W) et Power Factor (FP).
+
 ### Todo
+
+- Récupérer le bon fichier .json en fonction de l'ordre de grandeur du timeframe (minutes, heures, jours, semaines)
+- Adapter les axes des graphes au timeframe sélectionné
+- Rajouter les unités sur les graphes
+- Visualiser la consommation en kWh par une couleur sur la Calendar Map.
 
 # Documentation
 
