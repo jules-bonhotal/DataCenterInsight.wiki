@@ -55,6 +55,17 @@
 	- Visualiser la consommation en kWh par une couleur sur la Calendar Map.
 - Merger les visualisations de chacun pour avoir un site fonctionnel
 
+## Séance du 12/01/2025 (Rédaction : HANAMPATRA Gernido)
+
+### Done 
+
+- Line charts tooltip + s'adaptent au timeframe sélectionné : AUMASSON Yanis
+- Refactoring du code et modification du css (week, clock and timeframe selection) : BONHOTAL Jules
+- Graphique en couche et pie chart qui s'adapte au timeframe : KOCHKAR Baya
+- Correction de bugs : HANAMPATRA Gernido 
+
+### Todo
+
 # Documentation
 
 ## Données
