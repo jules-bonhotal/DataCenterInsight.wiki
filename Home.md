@@ -47,6 +47,7 @@ Esquisse Canvas.
 - Filtrage des données par plages de dates, heures, minutes et semaines : Kochkar Baya
 - Mise en place de plusieurs fonctions permettant de filtrer les données en fonction de critères temporels. 
    Ces fonctionnalités incluent :
+
       - Plages horaires : Filtrage précis des données selon des heures spécifiques, 
       -  Plages minutées : Filtrage  des intervalles au niveau des minutes .
       - Filtrage hebdomadaire : Gestion des semaines avec la possibilité de sélectionner les données selon leur numéro de semaine dans l’année. 
@@ -76,6 +77,7 @@ Esquisse Canvas.
 - Line charts tooltip + s'adaptent au timeframe sélectionné : AUMASSON Yanis
 - Refactoring du code et modification du css (week, clock and timeframe selection) : BONHOTAL Jules
 - Implémentation des graphiques + s'adaptent au timeframe sélectionné : KOCHKAR Baya
+
         - Graphiques en secteurs (Pie Charts) pour visualiser les métriques  notamment le CPU, la RAM et le GPU.
         - Graphiques de couches .
         - La matrice de corrélation.
