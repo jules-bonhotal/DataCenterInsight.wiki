@@ -1,4 +1,8 @@
-# Documentation
+# Projet
+
+L'objectif de ce projet est d'offrir une visualisation interactive sur un sujet avec un enjeu environnemental majeur, et qui nous concerne indirectement : la consommation électrique d'un data center. Nous souhaitions pouvoir observer facilement l'évolution de plusieurs métriques énergétiques au cours du temps, et notamment constater l'impact du CPU, de la RAM, et du GPU sur la consommation en générale - ce dernier étant de plus en plus utilisé dans l'entraînement et l'inférence de modèles génératifs.
+
+Ce projet s'inscrit également dans le cadre du cours de [Data Visualization](https://lyondataviz.github.io/teaching/lyon1-m2/2024/), enseigné par [M. Tabard Aurélien](https://tabard.fr/). [Lien de la formation Master II Data Science.](https://offre-de-formations.univ-lyon1.fr/parcours-1404/m2-data-science.html)
 
 ## Données
 
@@ -37,3 +41,7 @@ Pour la consommation électrique (Active Energy), on multiplie la valeur par l'u
 Désormais, la mesure "fecha_servidor" vaut soit un timestamp pour les minutes, heures et jours. Soit un numéro de semaine pour les semaines.
 
 Nous avons rajouté une mesure "cost" qui donne le coût estimé en USD à chaque échelle de temps (minute, heure, jour, semaine) à partir de ces [valeurs](https://worldpopulationreview.com/country-rankings/cost-of-electricity-by-country).
+
+## Outils utilisés
+
+- ChatGPT et Claude pour le code.
