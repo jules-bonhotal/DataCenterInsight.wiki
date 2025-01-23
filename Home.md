@@ -44,7 +44,12 @@ Esquisse Canvas.
 - Line charts : AUMASSON Yanis
 	- Pour les mesures suivantes : Voltage, Current, Power, Frequency, Active Energy, Temperature, Power Factor
 
-- Ecriture d'une fonction pour filtrer les données en fonction d'une plage de dates (pour les minutes, heures, jours) : KOCHKAR Baya
+- Filtrage des données par plages de dates, heures, minutes et semaines : Kochkar Baya
+- Mise en place de plusieurs fonctions permettant de filtrer les données en fonction de critères temporels. 
+Ces fonctionnalités incluent :
+Plages horaires : Filtrage précis des données selon des heures spécifiques, 
+Plages minutées : Filtrage  des intervalles au niveau des minutes .
+Filtrage hebdomadaire : Gestion des semaines avec la possibilité de sélectionner les données selon leur numéro de semaine dans l’année. 
 
 - Interface et logique JS du sélecteur de mesures (Voltage, Current, Power, Frequency, Active Energy, Temperature, Power Factor, Consommation %) : BONHOTAL Jules
 
@@ -70,7 +75,11 @@ Esquisse Canvas.
 
 - Line charts tooltip + s'adaptent au timeframe sélectionné : AUMASSON Yanis
 - Refactoring du code et modification du css (week, clock and timeframe selection) : BONHOTAL Jules
-- Graphique en couche et pie chart qui s'adapte au timeframe : KOCHKAR Baya
+- Implémentation des graphiques + s'adaptent au timeframe sélectionné : KOCHKAR Baya
+- Graphiques en secteurs (Pie Charts) pour visualiser les métriques  notamment le CPU, la RAM et le GPU.
+- Graphiques de couches .
+- La matrice de corrélation.
+- modification du css
 - Correction de bugs : HANAMPATRA Gernido 
 
 <img width="1453" alt="Sélection de métriques" src="https://github.com/user-attachments/assets/3929528a-33de-483a-b9b9-967a18f35739" />
