@@ -1,6 +1,4 @@
-# Wiki : Data‐Server Viz
-
-### Auteurs
+# Auteurs
 
 - BONHOTAL Jules - jules.bonhotal@etu.univ-lyon1.fr
 - KOCHKAR Sherine Baya - sherine-baya.kochkar@etu.univ-lyon1.fr
@@ -101,7 +99,7 @@ On a décidé d'enlever les métriques Power (W) et Power Factor (FP).
 
 Nous avons décidé d'abandonner la sélection du bon fichier .json en fonction de la granularité de notre sélection temporelle, au même titre que la coloration de la Calendar Map en fonction du kWh qui sert actuellement de sélecteur temporel.
 
-Nous pensions que ces ajouts modifieraient beaucoup trop la structure actuelle du code, or il ne nous reste qu'un jour pour finaliser le projet, après cela aucun ajout de fonctionnalités n'étant toléré.
+Nous pensons que ces ajouts modifieraient beaucoup trop la structure actuelle du code, or il ne nous reste qu'un jour pour finaliser le projet, après cela aucun ajout de fonctionnalités n'étant toléré.
 
 ## Séance du 14/01/2025 : Présentation orale du projet et retour
 
