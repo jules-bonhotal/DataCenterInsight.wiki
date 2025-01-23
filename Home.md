@@ -7,6 +7,8 @@
 
 # Planning (Cahier d'Avancement)
 
+[Document de Cadrage](https://github.com/jules-bonhotal/Projet-DataViz/blob/main/Document_de_Cadrage_DataViz.pdf)
+
 ## Séance du 18/12/2024 (Rédaction : AUMASSON Yanis)
 
 ### Done
