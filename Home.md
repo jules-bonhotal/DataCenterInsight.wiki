@@ -103,6 +103,9 @@ Nous avons décidé d'abandonner la sélection du bon fichier .json en fonction 
 
 Nous pensons que ces ajouts modifieraient beaucoup trop la structure actuelle du code, or il ne nous reste qu'un jour pour finaliser le projet, après cela aucun ajout de fonctionnalités n'étant toléré.
 
+![image](https://github.com/user-attachments/assets/51775673-38f7-4318-b56e-5b5baaaf749b)
+![image](https://github.com/user-attachments/assets/e9aa1ca9-4b22-4341-a32a-718ded30a061)
+
 ## Séance du 14/01/2025 : Présentation orale du projet et retour
 
 ### Todo
@@ -118,6 +121,8 @@ Nous pensons que ces ajouts modifieraient beaucoup trop la structure actuelle du
 - Les tâches mentionnées ci-dessus
 
 Pour la plage MinMax globale, nous avons décidé d'échelonner la plage de couleurs sur le minimum moyen et le maximum moyen de l'année 2021 en considérant chaque couple de variables.
+
+![image](https://github.com/user-attachments/assets/f79d2e37-2d32-46ab-a87e-ac7f59ce714e)
 
 ## Séance du 23/01/2025 : Rendu Final
 
