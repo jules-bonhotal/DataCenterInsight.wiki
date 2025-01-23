@@ -1,6 +1,13 @@
 # Wiki : Data‐Server Viz
 
-# Planning (Avancement)
+### Auteurs
+
+- BONHOTAL Jules - jules.bonhotal@etu.univ-lyon1.fr
+- KOCHKAR Sherine Baya - sherine-baya.kochkar@etu.univ-lyon1.fr
+- AUMASSON Yanis - yanis.aumasson@etu.univ-lyon1.fr
+- HANAMPATRA Gernido - gernido.hanampatra@etu.univ-lyon1.fr
+
+# Planning (Cahier d'Avancement)
 
 ## Séance du 18/12/2024 (Rédaction : AUMASSON Yanis)
 
@@ -13,6 +20,8 @@
 
 - Maquettage : KOCHKAR Baya et BONHOTAL Jules
 	- Création d'une maquette sur la visualisation "calendrier" puis sélection d'un intervalle spécifique
+
+Esquisse Canvas.
 
 ### Todo
 
@@ -81,42 +90,36 @@ On a décidé d'enlever les métriques Power (W) et Power Factor (FP).
 - Modifier le css
 - Adapter le graphique en couche en fonction du timeframe.
 
-# Documentation
+## Séance du 13/01/2025 (Rédaction : HANAMPATRA Gernido)
 
-## Données
+### Done 
 
-### Description
+- Modification du CSS pour avoir toutes les visualisations sur une même page, et la sélection de timeframe sur une page à part (acessible en appuyant sur un bouton), dans l'idée de pouvoir voir toutes les visus en même temps sans scroller.
+- Rajout des unités sur les graphes
+- Ajout d'une matrice de corrélation
+- Mise à jour du graphe de corrélation et du graphe en couche en fonction du timeframe
 
-[Données énergétiques d'un data serveur](https://ieee-dataport.org/open-access/data-server-energy-consumption-dataset)
+Nous avons décidé d'abandonner la sélection du bon fichier .json en fonction de la granularité de notre sélection temporelle, au même titre que la coloration de la Calendar Map en fonction du kWh qui sert actuellement de sélecteur temporel.
 
-Les données proviennent d'un data serveur situé en Equateur. Les dimensions suivantes ont été mesurées chaque seconde à partir de la 18 semaines de 2021 : 
- 
-- Voltage (V)
-- Currennt (A)
-- Power (PA) - Watts (W)
-- Frecuency - Hertz (Hz)
-- Active Energy - kilowatts per hour (KWh)
-- Power factor - Adimentional
-- ESP32 temperature - Centigrade Degrees (°C)
-- CPU consumption - Percentage (%)
-- CPU power consumption - Percentage (%)
-- CPU temperature - Centigrade Degrees (°C)
-- GPU consumption - Percentage (%)
-- GPU power consumption - Percentage (%)
-- GPU temperature - Centigrade Degrees (°C)
-- RAM memory consumption - Percentage (%)
-- RAM memory power consumption - Percentage (%)
+Nous pensions que ces ajouts modifieraient beaucoup trop la structure actuelle du code, or il ne nous reste qu'un jour pour finaliser le projet, après cela aucun ajout de fonctionnalités n'étant toléré.
 
-Pour calculer le prix associé à la consommation électrique en Equateur pour l'année 2021, nous avons utilisé cette [source de données](https://worldpopulationreview.com/country-rankings/cost-of-electricity-by-country).
+## Séance du 14/01/2025 : Présentation orale du projet et retour
 
-### Prétraitement des données
+### Todo
 
-Les données faisant plus de 1.5GB, il est nécessaire de les prétraiter.
+- Modifier le CSS pour avoir la sélection temporelle et les graphes sur la même page, quitte à scroller un peu, car jongler entre la sélection et les graphes était rébarbatif.
+- Retravailler sur les labels des axes pour qu'ils soient visibles lorsque l'on change de timeframe.
+- Ajuster les couleurs de la matrice de corrélation pour qu'elles soient sur une plage MinMax globale.
 
-Nous avons donc agréger chacune des mesures par minute, heure, jour, et semaine en les moyennant.
+## Séance du 20/01/2025
 
-Pour la consommation électrique (Active Energy), on multiplie la valeur par l'unité de temps convertie en heure.
+### Done
 
-Désormais, la mesure "fecha_servidor" vaut soit un timestamp pour les minutes, heures et jours. Soit un numéro de semaine pour les semaines.
+- Les tâches mentionnées ci-dessus
 
-Nous avons rajouté une mesure "cost" qui donne le coût estimé en USD à chaque échelle de temps (minute, heure, jour, semaine) à partir de ces [valeurs](https://worldpopulationreview.com/country-rankings/cost-of-electricity-by-country).
+Pour la plage MinMax globale, nous avons décidé d'échelonner la plage de couleurs sur le minimum moyen et le maximum moyen de l'année 2021 en considérant chaque couple de variables.
+
+## Séance du 23/01/2025 : Rendu Final
+
+- Mise à jour du README et du Wiki
+- Refactoring du code
